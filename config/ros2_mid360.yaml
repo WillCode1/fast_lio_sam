@@ -97,8 +97,8 @@ fast_lio_sam:
         save_keyframe_en: true
         save_keyframe_descriptor_en: false
         # map_path: "/home/will/tmp/out_bag/"
-        map_path: "/home/will/tmp/out_bag/"
-        # map_path: "/home/will/tmp/test/"
+        # map_path: "/home/will/tmp/out_bag/"
+        map_path: "/home/will/tmp/test/"
 
         save_pgm: true
         pgm_resolution: 0.05
